@@ -23,6 +23,11 @@ E-commerce operations and web agencies dealing with multi-supplier feeds face re
 
 **Smart CSV Importer** turns fragile, messy supplier feeds into deterministic, production-ready datasets ready for Shopify, WooCommerce, Magento, PrestaShop, or custom ERPs.
 
+<img width="1063" height="832" alt="image" src="https://github.com/user-attachments/assets/7ab3d174-0392-46b5-9197-ef828fdb9b3a" />
+<img width="1035" height="801" alt="image" src="https://github.com/user-attachments/assets/742d825f-3f77-4c6b-973f-8899805ca0bd" />
+<img width="1047" height="826" alt="image" src="https://github.com/user-attachments/assets/f20cc9b8-62ed-40a0-b6a0-a5e7c063bd9a" />
+**Dashboard overview (interface localized in Italian for the domestic market).**
+
 ## Operator Workflow (Isolated Local Pipeline)
 
 The pipeline is executed locally in an isolated environment to ensure maximum speed, zero memory exhaustion, and total data confidentiality:
@@ -86,6 +91,10 @@ Chi gestisce listini multi-fornitore per e-commerce e web agency affronta ogni s
 - **Rischi GDPR e riservatezza listini:** caricare listini prezzi riservati dei fornitori su strumenti cloud non verificati o AI pubbliche espone dati aziendali sensibili a terze parti.
 
 **Smart CSV Importer** trasforma tracciati fornitori sporchi e fragili in file deterministici pronti per l'importazione immediata su Shopify, WooCommerce, Magento, PrestaShop o ERP aziendali.
+
+<img width="1063" height="832" alt="image" src="https://github.com/user-attachments/assets/7ab3d174-0392-46b5-9197-ef828fdb9b3a" />
+<img width="1035" height="801" alt="image" src="https://github.com/user-attachments/assets/742d825f-3f77-4c6b-973f-8899805ca0bd" />
+<img width="1047" height="826" alt="image" src="https://github.com/user-attachments/assets/f20cc9b8-62ed-40a0-b6a0-a5e7c063bd9a" />
 
 ## Flusso Operativo (Pipeline Locale Isolata)
 
